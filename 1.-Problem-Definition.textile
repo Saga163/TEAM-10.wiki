@@ -6,8 +6,10 @@ A new shopping mall in Hubli is interested in having an innovative interactive r
 1.1 Question and answer
 
 
-| header | header | header |
-|--------|--------|--------|
-| a      |    b   |      c |
-| 1      |    2   |      3 |
-| foo    |   bar  |    baz |
+|Sl.No| Questions| Answer| Obj/Fun/Const|
+|1    |Should the machine be automatic or manual?      |    yes  |      obj |
+|2    | 1      |    2   |      3 |
+|3    | foo    |   bar  |    baz |
+
+
+ 
